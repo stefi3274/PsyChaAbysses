@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Écrire — PsyChanAbysses</title>
+<meta name="description" content="Un mot, une réaction, un désaccord. Écrivez-moi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PsyChanAbysses">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://psychanabysses.vercel.app/img/og-psy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PsyChanAbysses — Bienvenue dans ma cour. Stevenson Mervil.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://psychanabysses.vercel.app/img/og-psy.png">
+<meta property="og:url" content="https://psychanabysses.vercel.app/contact.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><span class="psy">Psy</span><span class="chan">Chan</span><span class="ab">Abysses</span></a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Les textes</a>
+      <a href="a-propos.html">Qui écrit</a>
+      <a href="contact.html" class="on">Écrire</a>
+    </nav>
+  </div>
+</header>
+
+<section class="entete">
+  <div class="wrap">
+    <span class="eyebrow">Écrire</span>
+    <h1 class="page-titre">Répondez-moi</h1>
+    <p class="page-sous">Un mot, une réaction, un désaccord. Je lis tout.</p>
+  </div>
+</section>
+
+<section class="page">
+  <div class="wrap contact-grid">
+    <div class="coord" id="coord">
+      <div class="coord-item">
+        <span class="lbl">Email</span>
+        <a class="val" id="cEmail" href="mailto:stevensonmervil69@gmail.com">stevensonmervil69@gmail.com</a>
+      </div>
+      <div class="coord-item">
+        <span class="lbl">Téléphone</span>
+        <a class="val" id="cTel" href="tel:+50955108873">+509 5510 8873</a>
+      </div>
+      <div class="coord-item">
+        <span class="lbl">Le rythme</span>
+        <span class="val" style="font-style:italic;color:var(--plomb)">Je réponds quand je réponds.</span>
+      </div>
+    </div>
+
+    <form class="form" id="motForm">
+      <div class="msg" id="motMsg"></div>
+      <div class="champ">
+        <label for="mNom">Votre nom</label>
+        <input type="text" id="mNom" name="nom" required placeholder="Comment vous appelez-vous ?">
+      </div>
+      <div class="champ">
+        <label for="mContact">Email ou téléphone</label>
+        <input type="text" id="mContact" name="contact" required placeholder="Pour vous répondre">
+      </div>
+      <div class="champ">
+        <label for="mMot">Votre mot</label>
+        <textarea id="mMot" name="mot" required placeholder="Dites ce que vous avez à dire."></textarea>
+      </div>
+      <button type="submit" class="btn">Envoyer <span>→</span></button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-in">
+      <p class="f-cit">« Je vous livrerai mon âme de temps en temps. »</p>
+      <nav class="f-liens">
+        <a href="index.html">Les textes</a>
+        <a href="a-propos.html">Qui écrit</a>
+        <a href="contact.html">Écrire</a>
+      </nav>
+    </div>
+    <div class="f-bas">
+      <span>© 2026 PsyChanAbysses — Stevenson Mervil</span>
+      <span>Conçu par SteFi Services</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

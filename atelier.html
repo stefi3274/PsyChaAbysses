@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'atelier — PsyChanAbysses</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PsyChanAbysses">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://psychanabysses.vercel.app/img/og-psy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PsyChanAbysses — Bienvenue dans ma cour. Stevenson Mervil.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://psychanabysses.vercel.app/img/og-psy.png">
+<meta property="og:url" content="https://psychanabysses.vercel.app/atelier.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><span class="psy">Psy</span><span class="chan">Chan</span><span class="ab">Abysses</span></a>
+    <nav class="menu"><a href="index.html">← La cour</a></nav>
+  </div>
+</header>
+
+<section class="atelier">
+  <div class="wrap">
+
+    <div id="setup" style="display:none" class="connexion">
+      <h2>Pas encore branché</h2>
+      <p class="sous">La base n'est pas configurée.</p>
+    </div>
+
+    <div id="vueConnexion" style="display:none">
+      <div class="connexion">
+        <h2>L'atelier</h2>
+        <p class="sous">C'est ici qu'on écrit.</p>
+        <form id="loginForm" class="form">
+          <div class="msg" id="loginMsg"></div>
+          <div class="champ">
+            <label for="lEmail">Email</label>
+            <input type="email" id="lEmail" required placeholder="stevensonmervil69@gmail.com">
+          </div>
+          <div class="champ">
+            <label for="lPass">Mot de passe</label>
+            <input type="password" id="lPass" required placeholder="••••••••">
+          </div>
+          <button type="submit" class="btn" style="width:100%;justify-content:center">Entrer</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="panneau" style="display:none">
+      <div class="a-tete">
+        <h1>L'atelier</h1>
+        <button class="btn btn-ghost" id="sortir">Sortir</button>
+      </div>
+
+      <div class="onglets">
+        <button class="onglet on" data-tab="ecrire">Écrire</button>
+        <button class="onglet" data-tab="textes">Mes textes</button>
+        <button class="onglet" data-tab="mots">Les mots reçus</button>
+        <button class="onglet" data-tab="reglages">Réglages</button>
+      </div>
+
+      <!-- ÉCRIRE -->
+      <div id="tab-ecrire">
+        <form class="editeur" id="texteForm">
+          <h3 id="formTitre">Nouveau texte</h3>
+          <div class="msg" id="texteMsg"></div>
+
+          <div class="champ" style="margin-bottom:20px">
+            <label for="tTitre">Titre</label>
+            <input type="text" id="tTitre" required placeholder="Le titre du texte">
+          </div>
+
+          <div class="champ" style="margin-bottom:20px">
+            <label for="tCat">Encre</label>
+            <select id="tCat" required>
+              <option value="Poésie">Poésie</option>
+              <option value="Narration">Narration</option>
+              <option value="Chroniques">Chroniques</option>
+            </select>
+          </div>
+
+          <div class="champ" style="margin-bottom:20px">
+            <label for="tExtrait">Extrait <span style="text-transform:none;letter-spacing:0;color:var(--plomb)">— ce qu'on lit avant de cliquer</span></label>
+            <textarea id="tExtrait" style="min-height:80px" placeholder="Deux ou trois phrases. Pas plus."></textarea>
+          </div>
+
+          <div class="champ" style="margin-bottom:20px">
+            <label>Une photo <span style="text-transform:none;letter-spacing:0;color:var(--plomb)">— si le texte en veut une</span></label>
+            <div class="apercu-photo" id="apercuPhoto"><span class="vide-txt">Aucune photo</span></div>
+            <input type="file" id="tPhoto" accept="image/*">
+          </div>
+
+          <div class="champ" style="margin-bottom:22px">
+            <label>Le texte</label>
+            <div class="barre" id="barre">
+              <button type="button" class="b" data-cmd="bold" title="Gras (Ctrl+B)">B</button>
+              <button type="button" class="i" data-cmd="italic" title="Italique (Ctrl+I)">I</button>
+              <span class="sep"></span>
+              <button type="button" class="mini" data-cmd="formatBlock" data-val="h2" title="Titre">Titre</button>
+              <button type="button" class="mini" data-cmd="formatBlock" data-val="h3" title="Sous-titre">Sous-titre</button>
+              <button type="button" class="q" data-cmd="formatBlock" data-val="blockquote" title="Citation">"</button>
+              <span class="sep"></span>
+              <button type="button" class="mini" data-cmd="insertUnorderedList" title="Liste">Liste</button>
+              <span class="sep"></span>
+              <button type="button" class="mini" id="btnImg" title="Insérer une image dans le texte">Image</button>
+              <button type="button" class="mini" data-cmd="removeFormat" title="Nettoyer le formatage">Nettoyer</button>
+            </div>
+            <div class="zone contenu" id="zone" contenteditable="true" data-vide="Écrivez. Vous corrigerez après. Ou pas."></div>
+            <input type="file" id="imgInline" accept="image/*" style="display:none">
+          </div>
+
+          <label class="opt" style="margin-bottom:24px">
+            <input type="checkbox" id="tPublie" checked>
+            Publier dans la cour <span style="color:var(--plomb)">— sinon, ça reste au brouillon</span>
+          </label>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="submit" class="btn" id="tSubmit">Publier</button>
+            <button type="button" class="btn btn-ghost" id="tAnnuler" style="display:none">Annuler</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- MES TEXTES -->
+      <div id="tab-textes" style="display:none">
+        <div class="compte" id="tCompte">—</div>
+        <div id="tListe"></div>
+      </div>
+
+      <!-- LES MOTS REÇUS -->
+      <div id="tab-mots" style="display:none">
+        <div class="compte" id="mCompte">—</div>
+        <div id="mListe"></div>
+      </div>
+
+      <!-- RÉGLAGES -->
+      <div id="tab-reglages" style="display:none">
+        <form class="editeur" id="regForm">
+          <h3>Vos coordonnées</h3>
+          <p style="color:var(--plomb);font-size:.92rem;margin-bottom:24px;font-style:italic">Ce qui s'affiche sur la page « Écrire ».</p>
+          <div class="msg" id="regMsg"></div>
+          <div class="champ" style="margin-bottom:20px">
+            <label for="rEmail">Email</label>
+            <input type="email" id="rEmail" placeholder="stevensonmervil69@gmail.com">
+          </div>
+          <div class="champ" style="margin-bottom:24px">
+            <label for="rTel">Téléphone</label>
+            <input type="text" id="rTel" placeholder="+509 5510 8873">
+          </div>
+          <button type="submit" class="btn">Enregistrer</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/atelier.js"></script>
+</body>
+</html>

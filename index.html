@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PsyChanAbysses — Stevenson Mervil</title>
+<meta name="description" content="Bienvenue dans ma cour. Je vous livrerai mon âme de temps en temps. Juste de temps en temps. Poésie, narration, chroniques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Spectral:ital,wght@0,300;0,400;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PsyChanAbysses">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://psychanabysses.vercel.app/img/og-psy.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PsyChanAbysses — Bienvenue dans ma cour. Stevenson Mervil.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://psychanabysses.vercel.app/img/og-psy.png">
+<meta property="og:url" content="https://psychanabysses.vercel.app/">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo"><span class="psy">Psy</span><span class="chan">Chan</span><span class="ab">Abysses</span></a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="index.html" class="on">Les textes</a>
+      <a href="a-propos.html">Qui écrit</a>
+      <a href="contact.html">Écrire</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">Poésie · Narration · Chroniques</span>
+    <h1>Bienvenue dans <span class="cour">ma cour</span></h1>
+    <p class="livre">
+      Je vous livrerai mon âme de temps en temps.
+      <span class="rature">Juste de temps en temps.</span>
+      <span class="reecrit">Juste de temps en temps.</span>
+    </p>
+    <div class="hero-meta">
+      <span class="trait"></span>
+      <span class="sig">Stevenson Mervil</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="encres" id="encres">
+      <button class="encre-btn on" data-cat="tous">Tout</button>
+      <button class="encre-btn" data-cat="Poésie">Poésie</button>
+      <button class="encre-btn" data-cat="Narration">Narration</button>
+      <button class="encre-btn" data-cat="Chroniques">Chroniques</button>
+    </div>
+    <div class="textes" id="textes"></div>
+    <div class="vide" id="vide"><p>La cour est encore vide. Le premier texte viendra.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-in">
+      <p class="f-cit">« Je suis un écrivain trop longtemps perfectionniste qui décide de ne plus trop l'être. »</p>
+      <nav class="f-liens">
+        <a href="index.html">Les textes</a>
+        <a href="a-propos.html">Qui écrit</a>
+        <a href="contact.html">Écrire</a>
+      </nav>
+    </div>
+    <div class="f-bas">
+      <span>© 2026 PsyChanAbysses — Stevenson Mervil</span>
+      <span>Conçu par SteFi Services</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script src="js/textes.js"></script>
+</body>
+</html>
